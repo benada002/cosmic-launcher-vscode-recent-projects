@@ -1,0 +1,13 @@
+(
+    name: "Vscode recent projects",
+    description: "Syntax: vsr <filename>\nExample: vsr my-project",
+    query: (
+        regex: "^(vsr ).*",
+        help: "vsr ",
+        isolate: true,
+        no_sort: true,
+        history: false
+    ),
+    bin: (path: "target/release/vscode-recent"),
+    icon: Name("vscode.svg"),
+)
